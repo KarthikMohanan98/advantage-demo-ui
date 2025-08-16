@@ -91,19 +91,11 @@ npx playwright test --reporter=html && npx playwright show-report
 ### User Management
 - User registration with random data
 - Login with valid and invalid credentials
-- Password recovery
-
-### Shopping Experience
-- Browse products by category
-- Search for products
-- View product details
-- Select product variations (color, quantity)
 
 ### Cart and Checkout
-- Add products to cart
-- Edit cart items (quantity, remove)
+- Add products to cart and checkout - Loggedin user
+- Add products to cart and checkout - Loggedout user
 - Complete checkout process with different payment methods
-- Order confirmation
 
 ##  Page Objects
 
@@ -130,7 +122,7 @@ Central access point for all page objects, simplifying test maintenance.
 - **Error handling**: Comprehensive failure reporting
 - **Cross-browser testing**: Consistent behavior verification
 
-## ⚙️ Configuration
+##  Configuration
 
 The framework uses Playwright's configuration to set:
 
